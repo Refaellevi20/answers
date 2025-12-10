@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0f172a, #020617);
+    color: white;
+  }
+  
+  /* Grid of buildings */
+  .building-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 30px;
+    justify-items: center;
+  }
+  
+  /* Building card */
+  .building-card {
+    background: #1e293b;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 320px;
+    transition: transform 0.3s ease;
+  }
+  
+  .building-card:hover {
+    transform: translateY(-6px);
+  }
+  
+  /* Building title */
+  .building-top {
+    background: linear-gradient(to right, #38bdf8, #0ea5e9);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  /* Floors */
+  .building-body {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+  }
+  
+  .floor {
+    background: #334155;
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .floor-name {
+    color: #facc15;
+    font-weight: bold;
+  }
+  
+  /* Windows inside floor */
+  .floor-windows {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  
+  .window {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    padding: 4px 6px;
+    font-size: 10px;
+    color: white;
+    text-align: center;
+    flex: 1 1 calc(50% - 6px);
+  }
+  
